@@ -1,4 +1,4 @@
-# vladahealth-com
+# Vlada Health
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vladahealth-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vladahealth.com/
+Vlada Health provides comprehensive healthcare data platforms, aggregating Medicare Advantage, Medicaid, ACA Marketplace, and price transparency datasets. Their APIs enable health plans, consultants, brokers, and researchers to access detailed plan benefits, star ratings, enrollment statistics, and provider information, supporting analytics, compliance, and decision‑making across the US healthcare ecosystem.
+
+**Areas:** Healthcare · Data · APIs · Medicare · Analytics
+
+## Vlada Health on APIs.io
+
+Everything profiled for Vlada Health is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vladahealth-com/](https://apis.io/providers/vladahealth-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Vlada Health Billing API](https://apis.io/apis/vladahealth-com/vladahealth-com-billing-api/) — The billing API from Vlada Health — 3 operation(s) for billing.
+- [Vlada Health Employer API](https://apis.io/apis/vladahealth-com/vladahealth-com-employer-api/) — The employer API from Vlada Health — 62 operation(s) for employer.
+- [Vlada Health Health API](https://apis.io/apis/vladahealth-com/vladahealth-com-health-api/) — The Health API from Vlada Health — 1 operation(s) for health.
+- [Vlada Health Identity API](https://apis.io/apis/vladahealth-com/vladahealth-com-identity-api/) — The Identity API from Vlada Health — 5 operation(s) for identity.
+- [Vlada Health Plan Market API](https://apis.io/apis/vladahealth-com/vladahealth-com-plan-market-api/) — The plan-market API from Vlada Health — 5 operation(s) for plan-market.
+- [Vlada Health Plan Record API](https://apis.io/apis/vladahealth-com/vladahealth-com-plan-record-api/) — The plan-record API from Vlada Health — 6 operation(s) for plan-record.
+- [Vlada Health Price Proofs API](https://apis.io/apis/vladahealth-com/vladahealth-com-price-proofs-api/) — The Price Proofs API from Vlada Health — 2 operation(s) for price proofs.
+- [Vlada Health Proofs API](https://apis.io/apis/vladahealth-com/vladahealth-com-proofs-api/) — The Proofs API from Vlada Health — 2 operation(s) for proofs.
+- [Vlada Health Pulse API](https://apis.io/apis/vladahealth-com/vladahealth-com-pulse-api/) — The pulse API from Vlada Health — 1 operation(s) for pulse.
+- [Vlada Health Tools API](https://apis.io/apis/vladahealth-com/vladahealth-com-tools-api/) — The Tools API from Vlada Health — 3 operation(s) for tools.
+- [Vlada Health Usage API](https://apis.io/apis/vladahealth-com/vladahealth-com-usage-api/) — The Usage API from Vlada Health — 1 operation(s) for usage.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Vlada Health Agentic Access](https://apis.io/agentic-access/vladahealth-com/vladahealth-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [EdiUploadRequest](https://apis.io/schemas/vladahealth-com/vladahealth-com-edi-upload-request/)
+- [FindingsActionRequest](https://apis.io/schemas/vladahealth-com/vladahealth-com-findings-action-request/)
+- [MonitorCreateRequest](https://apis.io/schemas/vladahealth-com/vladahealth-com-monitor-create-request/)
+- [ScenarioRunRequest](https://apis.io/schemas/vladahealth-com/vladahealth-com-scenario-run-request/)
+- [StartResponse](https://apis.io/schemas/vladahealth-com/vladahealth-com-start-response/)
+- [UploadRequest](https://apis.io/schemas/vladahealth-com/vladahealth-com-upload-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vladahealth Com Context](https://apis.io/jsonld/vladahealth-com/vladahealth-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vlada Health API Rules](https://apis.io/rules/vladahealth-com/vladahealth-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vlada Health Authentication](https://apis.io/security/vladahealth-com/vladahealth-com-authentication/)
+- [Vlada Health Domain Security](https://apis.io/security/vladahealth-com/vladahealth-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Vlada Health Plans Pricing](https://apis.io/plans/vladahealth-com/vladahealth-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.vladahealth.com/)
+- [Documentation](https://www.vladahealth.com/docs)
+- [Getting started](https://www.vladahealth.com/docs)
+- [Sign up](https://api.vladahealth.com/v1/studio/auth/login?state=%2Fomega)
+- [Changelog](https://www.vladahealth.com/docs/changelog)
+- [Privacy policy](https://www.vladahealth.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 46.5** — developing · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 50.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 42.6 |
+
+**Agent readiness 32.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 16.4** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vladahealth-com/](https://apis.io/providers/vladahealth-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vlada Health: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vladahealth-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
